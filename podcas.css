@@ -1,0 +1,260 @@
+body{
+    background-color: rgb(221, 219, 219);
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+*{
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+.btnbackk{
+    width: 1400px;
+    margin: auto;
+}
+.head span{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background-color: #fff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    
+    
+}
+
+#backBtn{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background: #fff;
+    border: none;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+
+#main{
+    width: 1400px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+}
+.library{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 400px;
+    height: 850px;
+    border-radius: 20px;
+    
+    background-color: #fff;
+    margin: 10px;
+    
+}
+.head{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 20px;
+}
+.library-parent{
+    display: flex;
+    flex-direction: column;
+    width: 380px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: rgb(221, 219, 219);
+    margin: 10px;
+
+}
+.library-parent h2{
+    margin-left: 20px;
+}
+.library-parent p{
+    margin-left: 20px;
+}
+.library-parent button{
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #fff;
+    border: 1px solid #000;
+    margin-left: 20px;
+
+}
+.podcasparent{
+    width: 1000px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+.podcasparent h2{
+    margin-left: 20px;
+}
+.pf{
+    width: 1000px;
+    height: 200px;
+    background-color: rgb(190, 188, 188);
+    display: flex;
+    flex-wrap: wrap;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+
+}
+.pf h1{
+    font-size: 50px;
+    width: 800px;
+    height: 50px;
+}
+.pf h3{
+    margin-top: -90px;
+    margin-left: 200px;
+}
+.pf img{
+    width: 130px;
+    height: 130px;
+    padding: 30px;
+  
+    
+}
+#popular{
+    width: 1000px;
+    
+    
+}
+
+
+.listpar{
+    width: 1000px;
+    height: 70px;
+    display:flex ;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    background-color: #fff;
+}
+.list :hover{
+    background-color: rgb(221, 219, 219);
+    transition: 3ms;
+}
+.listpar img{
+    width: 50px;
+}
+.listpar p{
+    width: 300px;
+    font-size: 20px;
+    margin: 0 50px;
+}
+.btn{
+    width: 900px;
+    height: 40px;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+
+}
+.btn i{
+    font-size: 30px;
+}
+
+.btn button{
+    width: 100px;
+    height: 30px;
+    border-radius: 30px;
+    
+}
+.btn #btn2{
+    background:none;
+    font-size: 20px;
+}
+.all{
+    display: flex;
+    flex-direction: row;
+}
+.allbum{
+    width: 200px;
+    margin: 5px;
+    text-align: center;
+}
+.allbum img{
+    width: 180px;
+    height: 180px
+
+}
+
+#fotter{
+    margin-top: 20px;
+    width: 100%;
+    background-color: #000;
+   
+   
+}
+ .fotter{
+    width: 1400px;
+    background-color: #000;
+    color: #fff;
+    margin: 0 auto;
+    display: flex;
+    padding: 30px;
+
+ }
+.fotter-parent{
+    width: 500px;
+}
+.fotter-parent img{
+    width: ;
+}
+.fotter-par1{
+    width: 600px;
+}
+.fotter-par1 .cor{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-top: 10px;
+}
+.cor img{
+    width: 40px;
+    border-radius: 100%;
+
+}
+.fotter-par2{
+    width: 400px;
+}
+.fotter-par2 .icon{
+    text-align: start;
+    align-items: start;
+    justify-content: start;
+}
+.fotter-par2 .icon i{
+    color: #fff;
+    font-size: 25px;
+   
+   
+}
+h5{
+    font-size: 20px;
+    font-weight: 300;
+    margin: 0;
+    padding: 0;
+    margin: 5px;
+}
+h6{
+    font-size: 20px;
+    font-weight: 200;
+    margin: 0;
+    padding: 0;
+}

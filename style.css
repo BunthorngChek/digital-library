@@ -1,0 +1,464 @@
+body{
+    background-color: rgb(221, 219, 219);
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+*{
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+h5{
+    font-size: 30px;
+    font-weight: 300;
+    margin: 0;
+    padding: 0;
+}
+h6{
+    font-size: 20px;
+    font-weight: 200;
+    margin: 0;
+    padding: 0;
+}
+
+#header{
+    width: 100%;
+    margin: 0;
+    position: absolute;
+    z-index: 100;
+}
+.header{
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    background-color: rgb(221, 219, 219);
+   
+}
+.navbar{
+    width: 1400px;
+    height: 60px;
+    border: 2px solid #000;
+    border-radius: 40px;
+    background-color: #fff;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+}
+div.logo{
+}
+.logo img{
+    width: 250px;
+    margin-left: 50px;
+
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+.menu li{
+    list-style: none;
+    padding: 20px 30px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.menu li:hover{
+    color: #16a2cc;
+    transition: 1ms;
+}
+
+
+.icon {
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.shortcut-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px; /* space between icons */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.shortcut-menu__item {
+    display: flex; 
+    align-items: center;
+}
+
+.shortcut-menu__btn,
+.account__btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
+
+.shortcut__icon {
+    width: 28px;
+    height: 28px;
+    color: #111; /* icon color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.shortcut__icon svg {
+    width: 25px;
+    height: 25px;
+    fill: currentColor;
+}
+
+.shortcut__icon:hover {
+    color: #16a2cc; /* optional hover effect */
+}
+
+.icon {
+    width: 170px;
+    height: 48px;
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shortcut-menu {
+    display: flex;
+    gap: 50px;
+}
+
+#main{
+    width: 1400px;
+    margin: 70px auto 0;
+}
+#add{
+    margin-top: 100px;
+}
+.add{
+    width: 1400px;
+    margin: auto;
+    display: flex;
+}
+.even{
+    width: 990px;
+    height: 380px;
+    padding: 10px;
+}
+.slider{
+    width:1000px;
+    height:390px;
+    overflow:hidden;
+    border-radius:10px;
+    position: relative;
+}
+
+.slides{
+    display:flex;
+    width:100%;
+    height:100%;
+    transition: transform 0.1s ease-in-out;
+    margin-top: 0;
+   
+    
+}
+
+
+.slides img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+   flex-shrink: 0;
+}
+
+.dots{
+    position: absolute;
+    bottom:15px;
+    width:100%;
+    text-align:center;
+}
+
+.dot{
+    width:10px;
+    height:10px;
+    background:#ccc;
+    border-radius:50%;
+    display:inline-block;
+    margin:0 5px;
+    transition:0.1s;
+}
+
+.dot.active{
+    background:white;
+}
+
+
+
+
+
+
+.podcas{
+    width: 380px;
+    height: 380px;
+    padding: 10px;
+}
+.podcas img{
+    width: 390px;
+}
+.products{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.card{
+    width: 223px;
+    height: 370px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 10px;
+
+}
+.card a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+.card img{
+    width: 190px;
+    height: 270px;
+    margin-top: 15px;
+
+}
+.card .title{
+    margin-bottom: 5px;
+}
+.card button{
+    width: 200px;
+    height: 30px;
+    background: #fff;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.card button:hover{
+    background-color:#16a2cc ;
+    transition: 2ms;
+}
+
+#acc{
+    margin: 10px;
+
+}
+.acc{
+
+}
+.mainpf{
+}
+#user{
+    display: flex;
+    flex-direction: row;
+    
+}
+.profile{
+    width: 200px;
+    height: 200px;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 20px;
+    margin: 10px;
+    
+}
+.profile a{
+    text-decoration: none;
+    color: #000;
+}
+.cover{
+    width: 200px;
+    height: 100px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.cover .img{
+    background-size: cover;
+}
+.profilepic{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    margin-top: -30px;
+    border: 3px solid #fff;
+}
+.profile .btn{
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.profile .btn button{
+    width: 80px;
+    border-radius: 7px;
+    background-color:#ced0d1 ;
+    color: #000;
+
+    
+}
+.audiobook{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    overflow-x: scroll;
+    padding: 10px;
+}
+.Book a{
+    width: 300px;
+    height: 80px;
+    background-color: #fff;
+    display: flex;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+}
+.Book a{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: #000;
+}
+.Book img{
+    height: 70px;
+    margin: 0 5px;
+}
+.Book #icon1 {    
+    font-size: 40px;
+    width: 50px;
+    margin-right: 10px;
+}
+.Book .text{
+    width: 200px;
+}
+.Book .title{
+    font-size: 20px;
+    font-weight: 500;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#fotter{
+    width: 100%;
+    background-color: #000;
+   
+   
+}
+ .fotter{
+    width: 1400px;
+    background-color: #000;
+    color: #fff;
+    margin: 0 auto;
+    display: flex;
+    padding: 30px;
+
+ }
+.fotter-parent{
+    width: 500px;
+}
+.fotter-parent img{
+    width: ;
+}
+.fotter-par1{
+    width: 600px;
+}
+.fotter-par1 .cor{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-top: 10px;
+}
+.cor img{
+    width: 40px;
+    border-radius: 100%;
+
+}
+.fotter-par2{
+    width: 400px;
+}
+.fotter-par2 .icon{
+    text-align: start;
+    align-items: start;
+    justify-content: start;
+}
+.fotter-par2 .icon i{
+    color: #fff;
+    font-size: 25px;
+   
+   
+}

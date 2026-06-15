@@ -1,0 +1,217 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    padding-top: 70px;
+    background-color: rgb(221, 219, 219);
+    font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+    width: 1400px;
+    margin: auto;
+}
+
+/* Navbar */
+#nav{
+    width: 100%;
+    margin: auto;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    margin: auto;
+    width:1400px;
+    z-index:1000;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.navbar #backBtn{
+}
+.head span{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background-color: #fff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    
+    
+}
+
+#backBtn{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background: none;
+    border: none;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+
+.menu{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+.menu li{
+    padding:20px 30px;
+    cursor:pointer;
+    position:relative;
+    font-weight:500;
+}
+
+.menu li.active{
+    color:#ff6900;
+}
+
+.menu li.active::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:3px;
+    background:#ff6900;
+}
+
+/* Product Section */
+.audio{
+
+}
+.head{
+
+}
+.pic img{
+    margin-right: 20px
+}
+.title h3{
+    font-size: 30px;
+}
+.title p{
+    padding: 10px;
+}
+.title .icon{
+    display: flex;border: 2px solid #000;
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(221, 219, 219);
+    cursor: pointer;
+}
+
+
+.section{
+    display:none;
+    text-align:center;
+    margin-top: 20px;
+}
+
+.section.active{
+    display:block;
+}
+
+.section img{
+    width:300px;
+  
+}
+
+
+
+.more{
+    display: flex;
+    flex-direction: column;
+
+}
+.moretap{
+}
+.moreparent{
+    width: 1400px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    text-align: start;
+    align-items: center;
+    padding: 0 50px;
+
+}
+
+.moreparent img{
+    width: 80px;
+}
+.moreparent .text{
+    padding: 20px;
+}
+.moreparent .text h4{
+    font-size: 20px;
+
+}
+.moreparent .icon{
+    margin-left: 300px;
+    display: flex;border: 2px solid #000;
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(221, 219, 219);
+}
+.header{
+    width: 1400px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+}
+.header img{
+    width: 400px;
+    margin: 40px;
+}
+.header .text{
+    text-align: start;
+    align-items: start;
+    justify-content: center;
+
+}
+.text h5{
+    font-size: 30px;
+    padding-top: 30px
+}
+.text h6{
+    font-size: 20px;
+    padding-bottom: 30px;
+}
+.text p{
+    width: 800px
+}
+
+.audio{
+    width: 1400px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+.head{
+    display: flex;
+    flex-direction: row;
+    text-align: start;
+    padding: 40px;
+}
+
